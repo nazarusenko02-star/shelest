@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- demo version: keep it out of search results so it is not mistaken for the cafe's official site -->
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Shelest — кава, сніданки та вино | Черкаси</title>
+  <meta name="description" content="Shelest — кафе в Черкасах на вул. Козацькій, 1/1. Specialty-кава, авторські сніданки, обіди та вино келихами. Меню з цінами, 3D-перегляд страв, відгуки гостей." />
+  <meta name="keywords" content="Shelest, Шелест, кафе Черкаси, кава Черкаси, сніданки Черкаси, вино Черкаси, кав'ярня Козацька" />
+  <meta name="theme-color" content="#0F2E21" />
+  <link rel="canonical" href="https://nazarusenko02-star.github.io/shelest/" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="uk_UA" />
+  <meta property="og:title" content="Shelest — кава, сніданки та вино" />
+  <meta property="og:description" content="Затишне кафе в Черкасах: specialty-кава, авторські сніданки та вино келихами." />
+  <meta property="og:image" content="https://cdn-media.choiceqr.com/prod-eat-shelest12/menu/WXIJyDF-yCdqbLm-NJJGDJo.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn-media.choiceqr.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css?v=20261220b" />
+  <link rel="stylesheet" href="css/account.css?v=20261220b" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Shelest",
+    "alternateName": "Шелест",
+    "description": "Кава, сніданки та вино",
+    "image": "https://cdn-media.choiceqr.com/prod-eat-shelest12/menu/WXIJyDF-yCdqbLm-NJJGDJo.webp",
+    "telephone": "+380960102111",
+    "email": "cafeshelest@gmail.com",
+    "servesCuisine": ["Сніданки", "Європейська", "Specialty-кава"],
+    "priceRange": "₴₴",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вулиця Козацька, 1/1",
+      "addressLocality": "Черкаси",
+      "addressRegion": "Черкаська область",
+      "postalCode": "18000",
+      "addressCountry": "UA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 49.4361788, "longitude": 32.0998592 },
+    "hasMap": "https://www.google.com/maps/place/Shelest/@49.4361788,32.0998592,17z",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "09:00", "closes": "21:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/shelest.cafe"]
+  }
+  </script>
+
+  <script defer src="js/config.js?v=20261220b"></script>
+  <script defer src="js/menu-data.js?v=20261220b"></script>
+  <script defer src="js/auth.js?v=20261220b"></script>
+  <script defer src="js/reviews.js?v=20261220b"></script>
+  <script defer src="js/viewer.js?v=20261220b"></script>
+  <script defer src="js/app.js?v=20261220b"></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <p class="demo-badge" role="note">
+    <span class="demo-badge__tag">Демо</span>
+    <span class="demo-badge__text">Це демонстраційна версія сайту, а не офіційний сайт кафе Shelest. Вона не має на меті нікого ввести в оману.</span>
+  </p>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__bar">
+      <a href="#top" class="header__logo" aria-label="Shelest — на головну">
+        <img src="assets/logo.png" alt="Shelest" width="52" height="52" />
+      </a>
+      <nav class="nav" id="nav" aria-label="Головна навігація">
+        <a href="#top" class="nav__link is-active">Головна</a>
+        <a href="#menu" class="nav__link">Меню</a>
+        <a href="#about" class="nav__link">Про нас</a>
+        <a href="#reviews" class="nav__link">Відгуки</a>
+        <a href="#contacts" class="nav__link">Контакти</a>
+      </nav>
+      <div class="header__actions">
+        <span class="open-badge" id="openBadgeHeader"><i></i><span>…</span></span>
+        <div id="authSlot" class="auth-slot"></div>
+        <button class="burger" id="burger" aria-label="Відкрити меню навігації" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__ghost" aria-hidden="true">Shelest</div>
+      <div class="hero__leaves" aria-hidden="true">
+        <span class="leaf l1"></span><span class="leaf l2"></span><span class="leaf l3"></span><span class="leaf l4"></span>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow eyebrow--light"><span></span>Черкаси · Козацька, 1/1</p>
+          <h1 class="hero__title">Кава, сніданки<br /><em>та вино</em></h1>
+          <p class="hero__lead">Тиха кав’ярня, де ранок починається з ідеального хендбрю, а вечір закінчується келихом шардоне. Авторська кухня, сезонні продукти й увага до кожної деталі.</p>
+          <div class="hero__cta">
+            <a href="#menu" class="btn btn--lime">Відкрити меню <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#contacts" class="btn btn--ghost">Як нас знайти</a>
+          </div>
+          <ul class="hero__facts">
+            <li><b>4.9<small>★</small></b><span>рейтинг у Google</span></li>
+            <li><b>08:00</b><span>відкриваємось у будні</span></li>
+            <li><b>5</b><span>методів заварювання</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__ring" aria-hidden="true"></div>
+          <div class="hero__ring hero__ring--2" aria-hidden="true"></div>
+          <button class="hero__plate" id="heroPlate" aria-label="Подивитися страву в 3D: Білковий омлет з тунцем">
+            <span class="hero__plate-img"><img src="https://cdn-media.choiceqr.com/prod-eat-shelest12/menu/img_lLH.webp" alt="Білковий омлет з тунцем" /></span>
+          </button>
+          <div class="hero__tag">
+            <span class="mono">Шеф рекомендує</span>
+            <strong>Білковий омлет з тунцем</strong>
+            <span class="hero__tag-price">330 ₴ <em>· натисніть, щоб розкласти</em></span>
+          </div>
+          <div class="hero__seal" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs><text><textPath href="#circ">SPECIALTY COFFEE · BRUNCH · WINE · </textPath></text></svg>
+            <img src="assets/logo.png" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Хендбрю V60</span><i>✦</i><span>Сирники з солоною карамеллю</span><i>✦</i><span>Піно Нуар</span><i>✦</i><span>Тост Бенедикт</span><i>✦</i><span>Фірмовий капучино</span><i>✦</i><span>Вафбургер</span><i>✦</i>
+          <span>Хендбрю V60</span><i>✦</i><span>Сирники з солоною карамеллю</span><i>✦</i><span>Піно Нуар</span><i>✦</i><span>Тост Бенедикт</span><i>✦</i><span>Фірмовий капучино</span><i>✦</i><span>Вафбургер</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURE ============ -->
+    <section class="section signature" id="signature">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow"><span></span>Вибір шефа<span></span></p>
+          <h2 class="section__title">Колекція <em>Shelest</em></h2>
+          <p class="section__lead">Страви, заради яких до нас повертаються. Натисніть на будь-яку — і подивіться, з чого вона складається.</p>
+        </div>
+        <div class="signature__grid" id="signatureGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="menu__head reveal">
+          <div>
+            <p class="eyebrow"><span></span>Меню</p>
+            <h2 class="section__title">Наше <em>меню</em></h2>
+          </div>
+          <div class="menu__search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="menuSearch" placeholder="Пошук страви чи напою" aria-label="Пошук у меню" />
+          </div>
+        </div>
+        <div class="menu__tabs" id="menuTabs" role="tablist" aria-label="Категорії меню"></div>
+        <p class="menu__subtitle" id="menuSubtitle"></p>
+        <div class="menu__grid" id="menuGrid" aria-live="polite"></div>
+        <p class="menu__note" id="menuNote"><span class="dot-3d">3D</span> Натисніть на позицію, щоб відкрити її в 3D, розкласти на інгредієнти та побачити рецепт.</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow eyebrow--light"><span></span>Про нас</p>
+          <h2 class="section__title section__title--light">Шелест листя,<br /><em>аромат кави</em></h2>
+          <p>Shelest — це місце, де місто стишується. Ми варимо specialty-каву п’ятьма ручними методами, готуємо сніданки, які хочеться фотографувати, і підбираємо вина, що пасують до наших страв.</p>
+          <p>Лосось солимо самі, телятину томимо годинами, а молоко для фірмового капучино обираємо так, щоб напій мав щільне тіло й десертний характер.</p>
+          <ul class="about__list">
+            <li><b>Specialty-кава</b><span>V60, Clever, Aeropress, Mugen, Paragon</span></li>
+            <li><b>Власний посол</b><span>лосось і заготовки готуємо самі</span></li>
+            <li><b>Вино келихами</b><span>Піно Нуар, Шардоне, Вердехо та інші</span></li>
+          </ul>
+        </div>
+        <div class="about__gallery reveal">
+          <figure class="about__img a1"><img src="https://cdn-media.choiceqr.com/prod-eat-shelest12/fMzGFTd-HsWZfpJ-JMBrlVo.jpeg" alt="Атмосфера кафе Shelest" loading="lazy" /></figure>
+          <figure class="about__img a2"><img src="https://cdn-media.choiceqr.com/prod-eat-shelest12/menu/YTfGkjE-CfdVicx-iHyjxgi.webp" alt="Хендбрю в Shelest" loading="lazy" /></figure>
+          <figure class="about__img a3"><img src="https://cdn-media.choiceqr.com/prod-eat-shelest12/menu/VhkOPVJ-XhAHbax-JHgOOTQ.jpeg_GCA.webp" alt="Тост Бенедикт" loading="lazy" /></figure>
+          <div class="about__badge"><span class="mono">з любов’ю</span><strong>Черкаси</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span></span>Що кажуть гості</p>
+          <h2 class="section__title">Незабутні <em>враження</em></h2>
+        </div>
+        <div id="reviewsRoot"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTS / MAP ============ -->
+    <section class="section contacts" id="contacts">
+      <div class="container contacts__grid">
+        <div class="contacts__card reveal">
+          <p class="eyebrow"><span></span>Завітайте до нас</p>
+          <h2 class="section__title">Ми чекаємо<br /><em>на вас</em></h2>
+          <ul class="contacts__list">
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><small class="mono">Адреса</small><a href="https://www.google.com/maps/place/Shelest/@49.4361788,32.0998592,17z" target="_blank" rel="noopener">вул. Козацька, 1/1, Черкаси</a></div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><small class="mono">Графік</small><span>Пн–Пт 08:00–21:00<br />Сб–Нд 09:00–21:00</span></div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <div><small class="mono">Телефон</small><a href="tel:+380960102111">+38 (096) 010 21 11</a></div>
+            </li>
+          </ul>
+          <div class="contacts__btns">
+            <a class="btn btn--forest" href="https://www.google.com/maps/dir/?api=1&destination=49.4361788,32.0998592" target="_blank" rel="noopener">Прокласти маршрут <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--outline" href="tel:+380960102111">Зателефонувати</a>
+          </div>
+        </div>
+        <div class="contacts__map reveal">
+          <iframe title="Shelest на карті Google" src="https://www.google.com/maps?q=Shelest,+%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%9A%D0%BE%D0%B7%D0%B0%D1%86%D1%8C%D0%BA%D0%B0+1/1,+%D0%A7%D0%B5%D1%80%D0%BA%D0%B0%D1%81%D0%B8&ll=49.4361788,32.0998592&z=17&hl=uk&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <div class="map__pin"><img src="assets/logo.png" alt="" /><span>Shelest</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo"><img src="assets/logo.png" alt="Shelest" /></span>
+          <p>Кава, сніданки та вино.<br />Затишна кав’ярня в серці Черкас.</p>
+          <div class="socials">
+            <a href="https://www.instagram.com/shelest.cafe" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+            </a>
+            <a href="https://www.google.com/maps/place/Shelest/@49.4361788,32.0998592,17z" target="_blank" rel="noopener" aria-label="Google Maps">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            </a>
+            <a href="mailto:cafeshelest@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="mono">Навігація</h4>
+          <a href="#menu">Меню</a>
+          <a href="#signature">Вибір шефа</a>
+          <a href="#about">Про нас</a>
+          <a href="#reviews">Відгуки</a>
+          <a href="#contacts">Контакти</a>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="mono">Графік роботи</h4>
+          <ul class="hours" id="hoursList">
+            <li data-day="1"><span>Понеділок</span><span>08:00 – 21:00</span></li>
+            <li data-day="2"><span>Вівторок</span><span>08:00 – 21:00</span></li>
+            <li data-day="3"><span>Середа</span><span>08:00 – 21:00</span></li>
+            <li data-day="4"><span>Четвер</span><span>08:00 – 21:00</span></li>
+            <li data-day="5"><span>П’ятниця</span><span>08:00 – 21:00</span></li>
+            <li data-day="6"><span>Субота</span><span>09:00 – 21:00</span></li>
+            <li data-day="0"><span>Неділя</span><span>09:00 – 21:00</span></li>
+          </ul>
+          <span class="open-badge open-badge--footer" id="openBadgeFooter"><i></i><span>…</span></span>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="mono">Контакти</h4>
+          <a href="https://www.google.com/maps/place/Shelest/@49.4361788,32.0998592,17z" target="_blank" rel="noopener" class="footer__line">
+            вул. Козацька, 1/1<br />Черкаси, 18000, Україна
+          </a>
+          <a href="tel:+380960102111" class="footer__line footer__big">+38 (096) 010 21 11</a>
+          <a href="mailto:cafeshelest@gmail.com" class="footer__line">cafeshelest@gmail.com</a>
+          <a href="https://www.instagram.com/shelest.cafe" target="_blank" rel="noopener" class="footer__line">@shelest.cafe</a>
+        </div>
+      </div>
+
+      <div class="footer__mega" aria-hidden="true">Shelest</div>
+
+      <div class="footer__bottom">
+        <span><span id="year">2026</span> · Демо-версія сайту, не офіційний сайт кафе Shelest.</span>
+        <span>Кава · Сніданки · Вино</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ 3D VIEWER ============ -->
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vName" hidden>
+    <div class="viewer__bg"></div>
+    <div class="viewer__stage" id="vStage">
+      <div class="viewer__ghost" id="vGhost" aria-hidden="true"></div>
+      <svg class="viewer__links" id="vLinks" aria-hidden="true"></svg>
+      <div class="viewer__scene" id="vScene">
+        <div class="plate3d" id="vPlate">
+          <div class="plate3d__body" id="vPlateBody"></div>
+          <div class="plate3d__top">
+            <div class="plate3d__food" id="vFood"></div>
+            <div class="plate3d__shine"></div>
+          </div>
+        </div>
+        <div class="plate3d__shadow" id="vShadow"></div>
+      </div>
+      <div class="viewer__ingr" id="vIngr"></div>
+      <div class="viewer__hint" id="vHint"><span class="pulse"></span><span id="vHintText">Натисніть на страву, щоб розкласти її на інгредієнти</span></div>
+      <div class="viewer__controls">
+        <button class="vbtn" id="vPrev" aria-label="Попередня позиція"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="vbtn vbtn--wide" id="vToggle">Розкласти</button>
+        <button class="vbtn" id="vNext" aria-label="Наступна позиція"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+      <span class="viewer__drag mono">⟲ потягніть, щоб обертати</span>
+    </div>
+
+    <aside class="viewer__panel" id="vPanel">
+      <button class="viewer__close" id="vClose" aria-label="Закрити"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <p class="eyebrow eyebrow--light" id="vCat"><span></span></p>
+      <h3 class="viewer__name" id="vName"></h3>
+      <div class="viewer__meta">
+        <span class="viewer__price" id="vPrice"></span>
+        <span class="viewer__weight mono" id="vWeight"></span>
+        <span class="viewer__tag" id="vTag"></span>
+      </div>
+      <p class="viewer__desc" id="vDesc"></p>
+      <h4 class="viewer__h mono" id="vIngLabel">Інгредієнти</h4>
+      <ul class="viewer__chips" id="vChips"></ul>
+      <h4 class="viewer__h mono" id="vRecipeLabel">Рецепт</h4>
+      <ol class="viewer__steps" id="vSteps"></ol>
+      <div class="viewer__foot">
+        <a class="btn btn--lime btn--block" href="tel:+380960102111">Забронювати столик <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="viewer__fine">Склад і подача можуть сезонно змінюватися — уточнюйте в офіціанта, особливо щодо алергенів.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Профіль гостя: читати й змінювати може лише сам власник
+    match /profiles/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Відгуки: читати можуть усі, писати — лише автор (1 відгук на гостя, id = uid)
+    match /reviews/{reviewId} {
+
+      function isValidReview(d) {
+        return d.keys().hasOnly(['uid', 'name', 'avatar', 'rating', 'text', 'createdAt', 'updatedAt'])
+          && d.uid == request.auth.uid
+          && d.rating is int && d.rating >= 1 && d.rating <= 5
+          && d.text is string && d.text.size() >= 10 && d.text.size() <= 600
+          && d.name is string && d.name.size() >= 1 && d.name.size() <= 80
+          && (!('avatar' in d) || (d.avatar is string && d.avatar.size() <= 400000));
+      }
+
+      allow read: if true;
+
+      allow create: if request.auth != null
+        && reviewId == request.auth.uid
+        && request.resource.data.uid == request.auth.uid
+        && isValidReview(request.resource.data)
+        && request.resource.data.createdAt == request.time;
+
+      allow update: if request.auth != null
+        && resource.data.uid == request.auth.uid
+        && isValidReview(request.resource.data)
+        && request.resource.data.createdAt == resource.data.createdAt;
+
+      allow delete: if request.auth != null
+        && resource.data.uid == request.auth.uid;
+    }
+  }
+}
